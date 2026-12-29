@@ -39,3 +39,16 @@ Add screenshots of the running project here after opening `index.html` in a brow
 
 ## Future improvements
 The simulation can later be connected to an ESP8266/ESP32 and relay module to control physical lights. This hardware connection is not included in the current version.
+Project Screenshots
+
+1. All Lights OFF
+
+"All Lights OFF" (YOUR_FIRST_IMAGE_FILENAME)
+
+2. All Lights ON
+
+"All Lights ON" (YOUR_SECOND_IMAGE_FILENAME)
+
+3. Three Lights ON
+
+"Three Lights ON" (YOUR_THIRD_IMAGE_FILENAME)
